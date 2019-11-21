@@ -1,1 +1,1 @@
-Welcome to the gwm wiki!
+# Browse the Sidebar!
