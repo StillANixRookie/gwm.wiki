@@ -6,4 +6,14 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmget)_
 |     | Table of Contents |
 |:---:|:--- |
-get <gwmvariable>
+|  1  |[NAME](https://github.com/StillANixRookie/gwm/wiki/gwmget#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/gwm/wiki/gwmget#synopsis)|
+
+
+# SYNOPSIS
+
+```
+gwmget <variable>
+gwmget --help|-h
+```
+
