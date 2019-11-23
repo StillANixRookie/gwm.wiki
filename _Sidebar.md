@@ -10,3 +10,6 @@
 - [gwmpulse](https://github.com/StillANixRookie/gwm/wiki/gwmpulse)
 - [gwmrel](https://github.com/StillANixRookie/gwm/wiki/gwmrel)
 - [gwmsbar](https://github.com/StillANixRookie/gwm/wiki/gwmsbar)
+- [gwmtest](https://github.com/StillANixRookie/gwm/wiki/gwmtest)
+- [gwmunder](https://github.com/StillANixRookie/gwm/wiki/gwmunder)
+- [gwmwmenu](https://github.com/StillANixRookie/gwm/wiki/gwmwmenu)

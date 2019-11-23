@@ -20,5 +20,11 @@ gwmpulse --help|-h
 
 # EXAMPLES
 
+Pulsing border
+
 [[/images/pulse.gif|pulse]]
+
+Rainbow border
+
 [[/images/rainbow.gif|rainbow]]
+
