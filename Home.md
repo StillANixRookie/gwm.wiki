@@ -9,13 +9,30 @@ Make sure the repo is in your `~/.config`, and add `~/.config/gwm/bin` to your
 
 Add `gwmlstn &` to your `~/.xinitrc` or `~/.xprofile`. Also add `gwmpulse &` if
 you wan the focussed window border to pulse. The colours that `gwmpulse` uses
-are taken from the bin folder, so can be changed.
+are taken from `~/.config/gwm/bin/pulsecolors`, so can be changed.
 
 ## `config` file
 
 Variables that are used by the scripts in `~/.config/gwm/bin` are all set in
 `~/.config/gwm/config`, which can be `source`d by one of the scripts, or
 `gwmget <variable>` can be used to extract a single variable.
+
+My `config`:
+
+```sh
+TOPPAD=30
+LEFTPAD=100
+RIGHTPAD=100
+BOTTOMPAD=0
+BORDER=4
+GAP=20
+FSFL=$HOME/.config/gwm/fullscreen
+SBARSTACK=$HOME/.config/gwm/sbarstack
+SBARFOCUS=$HOME/.config/gwm/sbarfocus
+SBARMAJOR=$HOME/.config/gwm/sbarmajor
+SBARMINOR=$HOME/.config/gwm/sbarminor
+SBARCONF=$HOME/.config/gwm/sbarconf
+```
 
 # The scripts
 
