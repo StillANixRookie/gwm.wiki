@@ -1,3 +1,5 @@
+[[/images/scrot.png|screenshot]]
+
 # Configuration
 
 ## Set-up
