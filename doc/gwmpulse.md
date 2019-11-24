@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmpulse</h1>
-</div>
-
 ### _[ master/scr/gwmpulse](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmpulse)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmpulse)_
 |     | Table of Contents |

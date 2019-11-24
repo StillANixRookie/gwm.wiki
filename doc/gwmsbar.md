@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmsbar</h1>
-</div>
-
 ### _[ master/scr/gwmsbar](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmsbar)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmsbar)_
 |     | Table of Contents |

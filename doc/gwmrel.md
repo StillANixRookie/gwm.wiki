@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmrel</h1>
-</div>
-
 ### _[ master/scr/gwmrel](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmrel)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmrel)_
 |     | Table of Contents |

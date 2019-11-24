@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmdeet</h1>
-</div>
-
 ### _[ master/scr/gwmdeet](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmdeet)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmdeet)_
 |     | Table of Contents |

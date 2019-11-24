@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmtest</h1>
-</div>
-
 ### _[ master/scr/gwmtest](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmtest)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmtest)_
 |     | Table of Contents |

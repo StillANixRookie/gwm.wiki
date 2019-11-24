@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwmgrid</h1>
-</div>
-
 ### _[ master/scr/gwmgrid](https://github.com/StillANixRookie/gwm/blob/master/scr/gwmgrid)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/gwm/master/scr/gwmgrid)_
 |     | Table of Contents |
